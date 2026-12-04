@@ -125,4 +125,8 @@ Pour voir comment Hydra est utilisé dans la vraie vie et par sa communauté, lo
 
 ___
 
+### Synthèse
+
+Cette veille technologique permet aux programmeurs d'explorer une approche créative et visuelle avec les mouvements, les couleurs, les images et d'autres effets en direct. Les sources consultées comme documentation officielle, guides, historique et vidéo communautaire, aident à mieux comprendre le *live coding* avec Hydra, tout en montrant qu'il faut vérifier les réponses de l'IA avec les vraies ressources du projet.
+
 
