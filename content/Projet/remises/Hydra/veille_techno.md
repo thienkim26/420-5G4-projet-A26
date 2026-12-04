@@ -121,10 +121,17 @@ ___
 
 ## Sources réseaux sociaux
 
+### Introduction to Hydra (Flor de Fuego & Naoto Hieda)
+
 {{< youtube TMRooK2c8Is >}}
 
 Pour voir comment Hydra est utilisé dans la vraie vie et par sa communauté, loin d'une simple pub ou d'une présentation commerciale, l'atelier Introduction to Hydra sur YouTube est un super exemple. Il est animé par Flor de Fuego — professeure d'art et collaboratrice sur Hydra — aux côtés de Naoto Hieda, qui était alors étudiant en art et qui est aussi un collaborateur sur Hydra, aidant tous deux à faire une introduction accessible à l'outil. Ensemble, ils expliquent de façon simple et concrète ce qu'est le live coding visuel, comment on relie les fonctions entre elles un peu comme sur un synthétiseur modulaire, et comment les débutants peuvent commencer à expérimenter sans se compliquer la vie, simplement en changeant des chiffres ou en lançant une ligne de code en direct pour voir tout de suite ce que ça donne à l'écran. En plus des exemples concrets et pratiques — comme l'utilisation de solid, gradient ou shape, l'ajout d'une webcam ou l'essai de différents modes de mélange — la vidéo montre aussi très bien l'ambiance et l'esprit de la communauté autour d'Hydra : créer à distance ensemble, partager des ressources libres, s'entraider sur des espaces comme Discord, et discuter honnêtement de ce que l'outil peut faire ou non dans des projets réels.
 
+### Olivia Jack - Hydra, Live Coding Visuals in the Browser
+
+{{< youtube cw7tPDrFIQg >}}
+
+Cette conférence d'Olivia Jack, la créatrice d'Hydra, est une excellente ressource pour comprendre non seulement comment utiliser l'outil, mais surtout pourquoi il a été conçu. Elle y présente sa démarche artistique et technique, en expliquant comment Hydra s'inspire des synthétiseurs vidéo analogiques modulaires, du routage de signaux et des boucles de rétroaction pour transformer des chaînes de fonctions JavaScript en shaders exécutés en temps réel sur la carte graphique. à travers des démonstrations en direct mêlant oscillateurs, webcam, flux vidéo externes et réactivité audio, cette vidéo offre un éclairage précieux sur la philosophie derrière le live coding visuel, l'expérimentation et le partage communautaire sur le web.
 ___
 
 ### Synthèse
