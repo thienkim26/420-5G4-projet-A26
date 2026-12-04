@@ -101,7 +101,7 @@ ___
 
 Oui, une ressource officielle principale reprend et détaille la synthèse générée par Perplexity :
 
-* **Le portail de documentation officiel (`https://hydra.ojack.xyz/docs/`) :** C'est le guide de référence d'Olivia Jack. Il confirme l'architecture globale résumée par l'IA (JavaScript compilé vers WebGL et logique inspirée des synthétiseurs modulaires analogiques) tout en ajoutant des tutoriels pas-à-pas et des exemples de code exécutables directement dans le navigateur.
+**Le portail de documentation officiel (`https://hydra.ojack.xyz/docs/`) :** C'est le guide de référence d'Olivia Jack. Il confirme l'architecture globale résumée par l'IA (JavaScript compilé vers WebGL et logique inspirée des synthétiseurs modulaires analogiques) tout en ajoutant des tutoriels pas-à-pas et des exemples de code exécutables directement dans le navigateur.
 
 ___
 
