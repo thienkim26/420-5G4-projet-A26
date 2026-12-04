@@ -55,6 +55,22 @@ La logique de programmation suit le paradigme modulaire: au lieu de connecter de
 
 </div>
 
+### Deuxième prompt : Dépôt GitHub
+
+*Prompt emvoyé :*
+
+> *Quel est l'état actuel des dépôts GitHub Officiels d'Hydra et quelles sont les mises à jour récentes?*
+
+<div style="background-color: rgba(139, 92, 246, 0.12); padding: 20px">
+
+**Réponse de Perplexity :**
+
+Les résultats ne permettent pas de répondre précisément : aucun dépôt officiel de l'éditeur visuel Hydra d'Olivia Jack (hydra-synth/hydra) n'apparaît avec des mises à jour récentes. Les résultats concernent d'autres projets portant le même nom, comme hydralauncher, ory/hydra ou NixOS/hydra.
+
+Pour l'état réel du projet, il faudrait consulter directement l'organisation GitHub hydra-synth/hydra et son dépôt hydra-synth, car je n'ai pas pu vérifier leurs dates de commit ou leurs versions récentes.
+</div>
+
+
 ___
 
 ### L'analyse de Perplexity
