@@ -57,7 +57,7 @@ La logique de programmation suit le paradigme modulaire: au lieu de connecter de
 
 ### Deuxième prompt : Dépôt GitHub
 
-*Prompt emvoyé :*
+*Prompt envoyé :*
 
 > *Quel est l'état actuel des dépôts GitHub Officiels d'Hydra et quelles sont les mises à jour récentes?*
 
@@ -83,7 +83,7 @@ ___
 
 ### Comparaison entre la recherche manuelle et le modèle LLM
 
-##### Site Web Officielle
+##### Site Web officiel
 
 La recherche manuelle directe sur le site web d'Olivia Jack est un peu plus **compliquée** à naviguer pour quelqu'un qui débute avec Hydra. Pour aller plus **en profondeur** sur ce sujet et voir des exemples concrets, il faut souvent chercher sur d'autres pages ou dépôts GitHub liés à Olivia Jack.
 
@@ -114,3 +114,15 @@ Ensuite, la documentation officielle v2 est moins **détaillée** que le *Hydra 
 Pour aller plus en profondeur sur Hydra, on peut chercher des fonctions précises dans le code, comme *initVideo*. La page des fonctions est très pratique pour **mieux comprendre le fonctionnement d'Hydra**.
 
 Enfin, la page *Wikipédia* sur le Sandin Image Processor aide à comprendre l'histoire derrière l'outil, afin de donner un bon **contexte** dans les notes de cours.
+
+___
+
+## Sources réseaux sociaux
+
+{{< youtube TMRooK2c8Is >}}
+
+Pour voir comment Hydra est utilisé dans la vraie vie et par sa communauté, loin d'une simple pub ou d'une présentation commerciale, l'atelier Introduction to Hydra sur YouTube est un super exemple. Il est animé par Flor de Fuego — professeure d'art et collaboratrice sur Hydra — aux côtés de Naoto Hieda, qui était alors étudiant en art et qui est aussi un collaborateur sur Hydra, aidant tous deux à faire une introduction accessible à l'outil. Ensemble, ils expliquent de façon simple et concrète ce qu'est le live coding visuel, comment on relie les fonctions entre elles un peu comme sur un synthétiseur modulaire, et comment les débutants peuvent commencer à expérimenter sans se compliquer la vie, simplement en changeant des chiffres ou en lançant une ligne de code en direct pour voir tout de suite ce que ça donne à l'écran. En plus des exemples concrets et pratiques — comme l'utilisation de solid, gradient ou shape, l'ajout d'une webcam ou l'essai de différents modes de mélange — la vidéo montre aussi très bien l'ambiance et l'esprit de la communauté autour d'Hydra : créer à distance ensemble, partager des ressources libres, s'entraider sur des espaces comme Discord, et discuter honnêtement de ce que l'outil peut faire ou non dans des projets réels.
+
+___
+
+
