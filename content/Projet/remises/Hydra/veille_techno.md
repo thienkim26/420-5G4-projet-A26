@@ -35,13 +35,13 @@ L'architecture technique d'Hydra repose sur un moteur JavaScript qui compile du 
 
 Hydra est composé principalement de quatre dépôts: 
 
-* hydra (ou hydra-editor) : la page web contenant l'éditeur de code.
+* **hydra (ou hydra-editor)** : la page web contenant l'éditeur de code.
 
-* hydra-synth : le « moteur » qui traite votre code Hydra et produit du code GLSL (shaders). C'est le cœur technique, distribué aussi comme module npm autonome.
+* **hydra-synth** : le « moteur » qui traite votre code Hydra et produit du code GLSL (shaders). C'est le cœur technique, distribué aussi comme module npm autonome.
 
-* hydra-server : un programme backend pour la signalisation (signaling) et le stockage de la galerie.
+* **hydra-server** : un programme backend pour la signalisation (signaling) et le stockage de la galerie.
 
-* l10n : les fichiers de traduction de l'interface.
+* **l10n** : les fichiers de traduction de l'interface.
 
 ##### Modèle modulaire : sources -> transformations -> sortie
 
