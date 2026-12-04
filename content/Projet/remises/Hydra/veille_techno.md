@@ -59,15 +59,15 @@ La logique de programmation suit le paradigme modulaire: au lieu de connecter de
 
 *Prompt envoyé :*
 
-> *Quel est l'état actuel des dépôts GitHub Officiels d'Hydra et quelles sont les mises à jour récentes?*
+> *Quel est l’état actuel des dépôts GitHub  et les sites web Officiels d’Hydra et quelles sont les mises à jour récentes?*
 
 <div style="background-color: rgba(139, 92, 246, 0.12); padding: 20px">
 
 **Réponse de Perplexity :**
 
-Les résultats ne permettent pas de répondre précisément : aucun dépôt officiel de l'éditeur visuel Hydra d'Olivia Jack (hydra-synth/hydra) n'apparaît avec des mises à jour récentes. Les résultats concernent d'autres projets portant le même nom, comme hydralauncher, ory/hydra ou NixOS/hydra.
+Je n'ai pas trouvé de mise à jour récente pour les dépôts officiels d'Hydra (Olivia Jack). La seule trace de l'organisation [hydra-synth](https://github.com/orgs/hydra-synth/repositories) indique une dernière modification du dépôt hydra-synth.github.io le 22 juin 2025, et la page de documentation a été publiée le 10 juin 2025 . Les autres résultats concernent des projets homonymes (thc-hydra, ja7ad/hydra, hydralauncher). [github](https://github.com/orgs/hydra-synth/repositories)
 
-Pour l'état réel du projet, il faudrait consulter directement l'organisation GitHub hydra-synth/hydra et son dépôt hydra-synth, car je n'ai pas pu vérifier leurs dates de commit ou leurs versions récentes.
+Pour vérifier l'état actuel, consultez directement [github.com/hydra-synth/hydra](https://github.com/hydra-synth/hydra) et le site officiel [hydra.ojack.xyz](https://hydra.ojack.xyz/docs/), car mes résultats ne permettent pas de confirmer l'activité la plus récente.
 
 </div>
 
@@ -91,9 +91,11 @@ Perplexity simplifie cette première étape de recherche en regroupant directeme
 
 ##### GitHub
 
-Dans une recherche manuelle, on peut trouver un dépôt GitHub créé par Olivia Jack destiné aux débutants, mais celui-ci a été mis à jour pour la dernière fois il y a environ 4 ans.
+Lors d'une recherche manuelle, on trouve l'organisation d'hydra-synth sur GitHub, qui regroupe des dépôts comme `hydra`, `hydra-synth`, `hydra-extensions` et plusieurs d'autres. Dans le dépôts `hydra`, la dernière modification remonte à 2025. Ce dépôt toutefois actif avec deux pull-request, dont une récente datant du 25 avril 2026.
 
-De son côté, le modèle LLM n'arrive pas à vérifier les mises à jour récentes des dépôts officiels (`hydra-synth/hydra`) : il confond Hydra avec d'autres projets du même nom (comme `ory/hydra`) et nous renvoie vers GitHub pour vérifier nous-mêmes.
+De son côté, le modèle LLM trouve une dernière modification du dépôt `hydra-synth.github.io` le 22 juin 2025, et de sa page de documentation le 10 juin 2025. La date affichée sur GitHub ne correspond toutefois pas à ce que l'IA a écrit. L'IA ne voit pas les modifications récentes apportées par les collaborateurs d'Hydra ni les pull requests, ce qui donne l'impression que le dépôt GitHub n'est pas à jour.
+
+Les recherches manuelles dans l'organisation `hydra-synth` permettent d'obtenir des dates plus précises.
 
 ___
 
