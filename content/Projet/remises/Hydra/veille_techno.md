@@ -105,3 +105,12 @@ Oui, une ressource officielle principale reprend et détaille la synthèse gén�
 
 ___
 
+### Sources pour les notes de cours
+
+Pour mon corpus sur Hydra, j'ai choisi **quatre** sites qui se complètent bien pour comprendre l'outil. D'abord, le *Hydra Book* est un guide **détaillé** avec des exemples modifiables pour tester directement les effets visuels.
+
+Ensuite, la documentation officielle v2 est moins **détaillée** que le *Hydra Book*, mais c'est un bon point de départ pour voir comment Hydra fonctionne et c'est très utile pour le début des notes de cours et pour les **débutants**.
+
+Pour aller plus en profondeur sur Hydra, on peut chercher des fonctions précises dans le code, comme *initVideo*. La page des fonctions est très pratique pour **mieux comprendre le fonctionnement d'Hydra**.
+
+Enfin, la page *Wikipédia* sur le Sandin Image Processor aide à comprendre l'histoire derrière l'outil, afin de donner un bon **contexte** dans les notes de cours.
