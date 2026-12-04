@@ -3,7 +3,7 @@ title = "Veille technologique"
 weight = 1
 +++
 
-# Live-coding graphique avec Hydra
+# Live coding graphique avec Hydra
 
 ## Premier prompt LLM utilisé
 

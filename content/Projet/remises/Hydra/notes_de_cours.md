@@ -25,16 +25,19 @@ Il s'agit d'écrire et de modifier du code en temps réel pour générer et anim
 
 ## Hydra
 
-Hydra est un outil, où on va codé le graphique 
+Hydra est un outil, où on va codé le graphique.
 
 ### Qu'est-ce que Hydra?
 
 Olivia Jack est la créatrice de ce genre de live coding, où elle s'est inspiré du synthèse modulaire analogique.
 Hydra est un live coding video synth, qui roule directement sur un navigateur. C'est écrit en JavaScript et compilé à WebGL. 
 
-> Voici une image du Sanding Image Processor qu'Olivia Jack s'est inspiré de
+> Voici une image du Sanding Image Processor (synthèse modulaire analogique) qu'Olivia Jack s'est inspiré de
 
 ![Image du Sanding Image Processor](../../../../images/SIP.jpg)
+
+Le synthèse modulaire analogique est une vidéo synthèse, inventer par Dan Sandin.
+Il prend des signals des vidéos, les mélanges et les modifies ensemble similaire au *Moog synthesizer* (création des sons de formes, connecté par des cordons de brassage.). En utilisant des cordons de brassage, il connect les modules séparés pour produire à temps réel une vidéo avec des effets de complexité. Mais en Hydra, la connection entre les fonction en JavaScript se fait avec des points et des appels.
 
 ## Sources
 
