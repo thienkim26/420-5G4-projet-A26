@@ -68,8 +68,8 @@ La logique de programmation suit le paradigme modulaire: au lieu de connecter de
 Les résultats ne permettent pas de répondre précisément : aucun dépôt officiel de l'éditeur visuel Hydra d'Olivia Jack (hydra-synth/hydra) n'apparaît avec des mises à jour récentes. Les résultats concernent d'autres projets portant le même nom, comme hydralauncher, ory/hydra ou NixOS/hydra.
 
 Pour l'état réel du projet, il faudrait consulter directement l'organisation GitHub hydra-synth/hydra et son dépôt hydra-synth, car je n'ai pas pu vérifier leurs dates de commit ou leurs versions récentes.
-</div>
 
+</div>
 
 ___
 
@@ -78,3 +78,30 @@ ___
 La réponse de Perplexity à la question que je lui ai posée, explique bien en général la base et la structure d'Hydra d'Olivia Jack. Les explications sont simples et listent efficacement les différents dépôts (la structure) pour mieux développer le JavaScript ainsi que la logique modulaire (sources, transformations et sortie) de son fonctionnement. De plus, comme les pages consultées affichent leur date de dernière mise à jour, l'IA s'appuie bien sur les informations les plus récentes du site officiel d'Olivia Jack.
 
 Par contre, la réponse reste assez de base sur le fonctionnement de WebGL et ne donne pas d'exemple. Il faut donc aller voir la documentation pour avoir d'autres détails (comme d'autres fonctions, variables et paramètres) et le dépôt `hydra-synth` pour mieux comprendre les détails.
+
+___
+
+### Comparaison entre la recherche manuelle et le modèle LLM
+
+##### Site Web Officielle
+
+La recherche manuelle directe sur le site web d'Olivia Jack est un peu plus **compliquée** à naviguer pour quelqu'un qui débute avec Hydra. Pour aller plus **en profondeur** sur ce sujet et voir des exemples concrets, il faut souvent chercher sur d'autres pages ou dépôts GitHub liés à Olivia Jack.
+
+Perplexity simplifie cette première étape de recherche en regroupant directement les informations essentielles au même endroit. Par contre, pour tester du vrai code ou vérifier les détails techniques précis, revenir sur la documentation officielle et GitHub reste nécessaire.
+
+##### GitHub
+
+Dans une recherche manuelle, on peut trouver un dépôt GitHub créé par Olivia Jack destiné aux débutants, mais celui-ci a été mis à jour pour la dernière fois il y a environ 4 ans.
+
+De son côté, le modèle LLM n'arrive pas à vérifier les mises à jour récentes des dépôts officiels (`hydra-synth/hydra`) : il confond Hydra avec d'autres projets du même nom (comme `ory/hydra`) et nous renvoie vers GitHub pour vérifier nous-mêmes.
+
+___
+
+### Source pivot
+
+Oui, une ressource officielle principale reprend et détaille la synthèse générée par Perplexity :
+
+* **Le portail de documentation officiel (`https://hydra.ojack.xyz/docs/`) :** C'est le guide de référence d'Olivia Jack. Il confirme l'architecture globale résumée par l'IA (JavaScript compilé vers WebGL et logique inspirée des synthétiseurs modulaires analogiques) tout en ajoutant des tutoriels pas-à-pas et des exemples de code exécutables directement dans le navigateur.
+
+___
+
