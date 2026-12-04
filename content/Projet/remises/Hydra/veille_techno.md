@@ -45,7 +45,7 @@ Hydra est composé principalement de quatre dépôts:
 
 ##### Modèle modulaire : sources -> transformations -> sortie
 
-La logique de programmation suit le paradigme modulaire: on connecte des fonctions JavaScript avec des points et des appels; les arguments numériques jouent le rôle des boutons (knobs) des modules.
+La logique de programmation suit le paradigme modulaire: au lieu de connecter des modules avec des câbles, on connecte des fonctions JavaScript avec des points et des appels; les arguments numériques jouent le rôle des boutons (knobs) des modules.
 
 1. **Une source** générant un signal vidéo : `osc()`, `shape()`, `noise()`.
 
@@ -55,4 +55,10 @@ La logique de programmation suit le paradigme modulaire: on connecte des fonctio
 
 </div>
 
+___
 
+### L'analyse de Perplexity
+
+La réponse de Perplexity à la question que je lui ai posée, explique bien en général la base et la structure d'Hydra d'Olivia Jack. Les explications sont simples et listent efficacement les différents dépôts (la structure) pour mieux développer le JavaScript ainsi que la logique modulaire (sources, transformations et sortie) de son fonctionnement. De plus, comme les pages consultées affichent leur date de dernière mise à jour, l'IA s'appuie bien sur les informations les plus récentes du site officiel d'Olivia Jack.
+
+Par contre, la réponse reste assez de base sur le fonctionnement de WebGL et ne donne pas d'exemple. Il faut donc aller voir la documentation pour avoir d'autres détails (comme d'autres fonctions, variables et paramètres) et le dépôt `hydra-synth` pour mieux comprendre les détails.
